@@ -994,7 +994,7 @@ local title = Instance.new("TextLabel")
 title.Size = UDim2.new(1, -100, 0, 24)
 title.Position = UDim2.new(0, 24, 0, 8)
 title.BackgroundTransparency = 1
-title.Text = "TES SHADERS BILLY"
+title.Text = "Shaders Billy v20"
 title.TextColor3 = Color3.fromRGB(245, 245, 250)
 title.TextSize = 14
 title.Font = Enum.Font.GothamBold
@@ -1349,7 +1349,7 @@ end
 
 useTab(1)
 -- --- Preset ---
-makeLabel("Preset — sekali klik langsung jadi:", cursorY)
+makeLabel("Preset :", cursorY)
 cursorY = cursorY + 24
 local presetOrder = { "Realistic", "Cinematic", "Vibrant", "Golden Hour", "Night", "Soft Dream",
     "Vintage", "Anime", "Teal Orange", "Moody Dark",
